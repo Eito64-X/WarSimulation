@@ -1,0 +1,4 @@
+name: WarSimulation
+version: '${project.version}'
+main: org.warsimulation.WarSimulation
+api-version: '1.21'
